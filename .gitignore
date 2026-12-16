@@ -1,0 +1,15 @@
+# Python ortam ve derleme dosyaları
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Ortam değişkenleri (şifreler repoya atılmaz)
+.env
+
+# Eğitilmiş büyük model dosyası (train_model.py ile yeniden üretilir)
+models/*.joblib
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
