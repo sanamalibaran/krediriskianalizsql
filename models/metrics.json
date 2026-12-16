@@ -1,0 +1,70 @@
+{
+  "total_rows": 32581,
+  "train_rows": 26064,
+  "test_rows": 6517,
+  "default_rate": 0.2182,
+  "db_query_time_sec": 1.533,
+  "best_model": "RandomForest",
+  "models": [
+    {
+      "model_name": "LogisticRegression",
+      "accuracy": 0.8677,
+      "precision": 0.7692,
+      "recall": 0.5626,
+      "f1_score": 0.6499,
+      "roc_auc": 0.8694,
+      "confusion_matrix": [
+        [
+          4855,
+          240
+        ],
+        [
+          622,
+          800
+        ]
+      ],
+      "train_time_sec": 1.507,
+      "predict_time_sec": 0.188
+    },
+    {
+      "model_name": "RandomForest",
+      "accuracy": 0.934,
+      "precision": 0.9742,
+      "recall": 0.7166,
+      "f1_score": 0.8258,
+      "roc_auc": 0.931,
+      "confusion_matrix": [
+        [
+          5068,
+          27
+        ],
+        [
+          403,
+          1019
+        ]
+      ],
+      "train_time_sec": 4.717,
+      "predict_time_sec": 0.335
+    },
+    {
+      "model_name": "KNN",
+      "accuracy": 0.8874,
+      "precision": 0.8461,
+      "recall": 0.5914,
+      "f1_score": 0.6962,
+      "roc_auc": 0.8619,
+      "confusion_matrix": [
+        [
+          4942,
+          153
+        ],
+        [
+          581,
+          841
+        ]
+      ],
+      "train_time_sec": 0.204,
+      "predict_time_sec": 1.82
+    }
+  ]
+}
